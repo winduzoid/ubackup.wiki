@@ -1,3 +1,3 @@
-Welcome to the ubackup wiki!
+# Welcome to the ubackup wiki!
 
 [[Configuration]]
