@@ -1,3 +1,3 @@
 # Configuration
 
-[[Custom options for hosts / groups]]
+[[Custom options for hosts or groups]]
